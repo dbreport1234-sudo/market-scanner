@@ -28,7 +28,6 @@
   "BMY",
   "BTE",
   "BTG",
-  "BZ",
   "C",
   "CCL",
   "CDE",
@@ -67,7 +66,6 @@
   "HPQ",
   "IBN",
   "INFY",
-  "INSM",
   "INTC",
   "INTR",
   "IONQ",
@@ -77,6 +75,7 @@
   "JOBY",
   "KDP",
   "KHC",
+  "KLAC",
   "KO",
   "LRCX",
   "LYFT",
@@ -148,5 +147,6 @@
   "WULF",
   "WY",
   "XOM",
-  "XP"
+  "XP",
+  "YMM"
 ]
