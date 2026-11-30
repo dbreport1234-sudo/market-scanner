@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 14:49:25 (UTC+7)",
+  "updated_at": "2026-11-30 15:50:06 (UTC+7)",
   "limits": {
     "thai": 150,
     "us": 150,
@@ -23,14 +23,8 @@
     },
     "US": {
       "count": 150,
-      "added": [
-        "KLAC",
-        "YMM"
-      ],
-      "removed": [
-        "BZ",
-        "INSM"
-      ],
+      "added": [],
+      "removed": [],
       "source": "Nasdaq Trader symbol directory + Yahoo Finance most-active ranking"
     },
     "CRYPTO": {
