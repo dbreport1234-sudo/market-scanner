@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 14:58:20 (UTC+7)",
+  "updated_at": "2026-12-07 15:45:38 (UTC+7)",
   "limits": {
     "thai": 150,
     "us": 150,
@@ -23,8 +23,14 @@
     },
     "US": {
       "count": 150,
-      "added": [],
-      "removed": [],
+      "added": [
+        "MRK",
+        "RBLX"
+      ],
+      "removed": [
+        "JBS",
+        "STM"
+      ],
       "source": "Nasdaq Trader symbol directory + Yahoo Finance most-active ranking"
     },
     "CRYPTO": {
