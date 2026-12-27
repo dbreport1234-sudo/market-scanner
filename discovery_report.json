@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 13:26:26 (UTC+7)",
+  "updated_at": "2026-12-27 13:17:21 (UTC+7)",
   "limits": {
     "thai": 150,
     "us": 150,
@@ -22,8 +22,12 @@
       "source": "SET public stock quote list + Yahoo Finance most-active ranking"
     },
     "US": {
-      "count": 115,
-      "added": [],
+      "count": 118,
+      "added": [
+        "BMY",
+        "LVS",
+        "NLY"
+      ],
       "removed": [],
       "source": "Nasdaq Trader symbol directory + Yahoo Finance most-active ranking"
     },
