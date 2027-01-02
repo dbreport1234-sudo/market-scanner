@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 03:29:29 (UTC+7)",
+  "updated_at": "2027-01-02 08:26:06 (UTC+7)",
   "timeframe": "15m",
   "refresh_interval_minutes": 15,
   "method": "Closed candles only; EMA9/21 + RSI14 + Volume + ATR14",
